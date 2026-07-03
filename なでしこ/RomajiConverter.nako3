@@ -1,0 +1,44 @@
+# RomajiConverter.nako3
+# ローマ字→ひらがな変換
+
+「RomajiMap.nako3」を取り込む。
+
+!定数 MAX_CHUNK_LEN=8
+
+●(テキストを)RomajiConverter_toHiragana
+　　もし、テキスト==空ならば
+　　　　テキストを戻す。
+　　ここまで。
+　　N=テキストの文字数。
+　　結果=「」。
+　　i=1。
+　　(i<=N)の間
+　　　残り=N-i+1。
+　　　もし、MAX_CHUNK_LEN<残りならば
+　　　　　max_len=MAX_CHUNK_LEN。
+　　　そうでなければ
+　　　　　max_len=残り。
+　　　ここまで。
+　　　マッチ=空。
+　　　マッチ長=0。
+　　　len=max_len。
+　　　(len>=1)の間
+　　　　　chunk=テキストのi文字目からlen文字分を抽出。
+　　　　　カナ=chunkをRomajiMap_find。
+　　　　　もし、カナ!=空ならば
+　　　　　　　マッチ=カナ。
+　　　　　　　マッチ長=len。
+　　　　　　　抜ける。
+　　　　　ここまで。
+　　　　　len=len-1。
+　　　ここまで。
+　　　もし、マッチ!=空ならば
+　　　　　結果=結果+マッチ。
+　　　　　i=i+マッチ長。
+　　　そうでなければ
+　　　　　結果=結果+テキストのi文字目から1文字分を抽出。
+　　　　　i=i+1。
+　　　ここまで。
+　　ここまで。
+　　結果を戻す。
+ここまで。

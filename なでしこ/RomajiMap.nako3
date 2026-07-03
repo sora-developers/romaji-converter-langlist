@@ -1,0 +1,124 @@
+# RomajiMap.nako3
+# ローマ字→ひらがな変換マップ
+
+MAPとはハッシュ
+
+# --- ローマ字からひらがなへの変換マップ ---
+MAP@「a」＝「あ」。MAP@「i」＝「い」。MAP@「u」＝「う」。MAP@「e」＝「え」。MAP@「o」＝「お」
+
+MAP@「ka」＝「か」。MAP@「ki」＝「き」。MAP@「ku」＝「く」。MAP@「ke」＝「け」。MAP@「ko」＝「こ」
+
+MAP@「sa」＝「さ」。MAP@「shi」＝「し」。MAP@「si」＝「し」。MAP@「su」＝「す」。MAP@「se」＝「せ」。MAP@「so」＝「そ」
+
+MAP@「ta」＝「た」。MAP@「chi」＝「ち」。MAP@「ti」＝「ち」。MAP@「tsu」＝「つ」。MAP@「tu」＝「つ」
+MAP@「te」＝「て」。MAP@「to」＝「と」
+
+MAP@「na」＝「な」。MAP@「ni」＝「に」。MAP@「nu」＝「ぬ」。MAP@「ne」＝「ね」。MAP@「no」＝「の」
+
+MAP@「ha」＝「は」。MAP@「hi」＝「ひ」。MAP@「fu」＝「ふ」。MAP@「hu」＝「ふ」。MAP@「he」＝「へ」。MAP@「ho」＝「ほ」
+
+MAP@「ma」＝「ま」。MAP@「mi」＝「み」。MAP@「mu」＝「む」。MAP@「me」＝「め」。MAP@「mo」＝「も」
+
+MAP@「ya」＝「や」。MAP@「yu」＝「ゆ」。MAP@「yo」＝「よ」
+
+MAP@「ra」＝「ら」。MAP@「ri」＝「り」。MAP@「ru」＝「る」。MAP@「re」＝「れ」。MAP@「ro」＝「ろ」
+
+MAP@「wa」＝「わ」。MAP@「wo」＝「を」。MAP@「n」＝「ん」
+
+MAP@「ga」＝「が」。MAP@「gi」＝「ぎ」。MAP@「gu」＝「ぐ」。MAP@「ge」＝「げ」。MAP@「go」＝「ご」
+
+MAP@「za」＝「ざ」。MAP@「ji」＝「じ」。MAP@「zi」＝「じ」。MAP@「zu」＝「ず」。MAP@「ze」＝「ぜ」。MAP@「zo」＝「ぞ」
+
+MAP@「da」＝「だ」。MAP@「de」＝「で」。MAP@「do」＝「ど」
+
+MAP@「ba」＝「ば」。MAP@「bi」＝「び」。MAP@「bu」＝「ぶ」。MAP@「be」＝「べ」。MAP@「bo」＝「ぼ」
+
+MAP@「pa」＝「ぱ」。MAP@「pi」＝「ぴ」。MAP@「pu」＝「ぷ」。MAP@「pe」＝「ぺ」。MAP@「po」＝「ぽ」
+
+MAP@「kya」＝「きゃ」。MAP@「kyu」＝「きゅ」。MAP@「kyo」＝「きょ」
+
+MAP@「sha」＝「しゃ」。MAP@「shu」＝「しゅ」。MAP@「sho」＝「しょ」
+MAP@「sya」＝「しゃ」。MAP@「syu」＝「しゅ」。MAP@「syo」＝「しょ」
+
+MAP@「cha」＝「ちゃ」。MAP@「chu」＝「ちゅ」。MAP@「cho」＝「ちょ」
+MAP@「tya」＝「ちゃ」。MAP@「tyu」＝「ちゅ」。MAP@「tyo」＝「ちょ」
+
+MAP@「nya」＝「にゃ」。MAP@「nyu」＝「にゅ」。MAP@「nyo」＝「にょ」
+
+MAP@「hya」＝「ひゃ」。MAP@「hyu」＝「ひゅ」。MAP@「hyo」＝「ひょ」
+
+MAP@「mya」＝「みゃ」。MAP@「myu」＝「みゅ」。MAP@「myo」＝「みょ」
+
+MAP@「rya」＝「りゃ」。MAP@「ryu」＝「りゅ」。MAP@「ryo」＝「りょ」
+
+MAP@「gya」＝「ぎゃ」。MAP@「gyu」＝「ぎゅ」。MAP@「gyo」＝「ぎょ」
+
+MAP@「ja」＝「じゃ」。MAP@「ju」＝「じゅ」。MAP@「jo」＝「じょ」
+MAP@「jya」＝「じゃ」。MAP@「jyu」＝「じゅ」。MAP@「jyo」＝「じょ」
+
+MAP@「bya」＝「びゃ」。MAP@「byu」＝「びゅ」。MAP@「byo」＝「びょ」
+
+MAP@「pya」＝「ぴゃ」。MAP@「pyu」＝「ぴゅ」。MAP@「pyo」＝「ぴょ」
+
+MAP@「la」＝「ぁ」。MAP@「li」＝「ぃ」。MAP@「lu」＝「ぅ」。MAP@「le」＝「ぇ」。MAP@「lo」＝「ぉ」
+MAP@「xa」＝「ぁ」。MAP@「xi」＝「ぃ」。MAP@「xu」＝「ぅ」。MAP@「xe」＝「ぇ」。MAP@「xo」＝「ぉ」
+
+MAP@「lya」＝「ゃ」。MAP@「lyi」＝「ぃ」。MAP@「lyu」＝「ゅ」。MAP@「lye」＝「ぇ」。MAP@「lyo」＝「ょ」
+MAP@「xya」＝「ゃ」。MAP@「xyi」＝「ぃ」。MAP@「xyu」＝「ゅ」。MAP@「xye」＝「ぇ」。MAP@「xyo」＝「ょ」
+
+MAP@「ltu」＝「っ」。MAP@「xtu」＝「っ」
+MAP@「lwa」＝「ゎ」。MAP@「xwa」＝「ゎ」
+
+MAP@「va」＝「ゔぁ」。MAP@「vi」＝「ゔぃ」。MAP@「vu」＝「ゔ」。MAP@「ve」＝「ゔぇ」。MAP@「vo」＝「ゔぉ」
+MAP@「vya」＝「ゔゃ」。MAP@「vyu」＝「ゔゅ」。MAP@「vyo」＝「ゔょ」
+
+MAP@「she」＝「しぇ」。MAP@「je」＝「じぇ」。MAP@「che」＝「ちぇ」
+
+MAP@「tsa」＝「つぁ」。MAP@「tsi」＝「つぃ」。MAP@「tse」＝「つぇ」。MAP@「tso」＝「つぉ」
+
+MAP@「dya」＝「ぢゃ」。MAP@「dyu」＝「ぢゅ」。MAP@「dyo」＝「ぢょ」
+
+MAP@「dhi」＝「でぃ」。MAP@「dhu」＝「でゅ」
+MAP@「dha」＝「でゃ」。MAP@「dhe」＝「でぇ」。MAP@「dho」＝「でょ」
+
+MAP@「fa」＝「ふぁ」。MAP@「fi」＝「ふぃ」。MAP@「fe」＝「ふぇ」。MAP@「fo」＝「ふぉ」
+MAP@「fyu」＝「ふゅ」
+
+MAP@「kwa」＝「くぁ」。MAP@「kwi」＝「くぃ」。MAP@「kwe」＝「くぇ」。MAP@「kwo」＝「くぉ」
+MAP@「gwa」＝「ぐぁ」。MAP@「gwi」＝「ぐぃ」。MAP@「gwe」＝「ぐぇ」。MAP@「gwo」＝「ぐぉ」
+
+MAP@「ye」＝「いぇ」。MAP@「wi」＝「うぃ」。MAP@「we」＝「うぇ」
+
+MAP@「nn」＝「ん」
+
+MAP@「,」＝「、」
+MAP@「.」＝「。」
+MAP@「/」＝「/」
+MAP@「(」＝「(」
+MAP@「)」＝「)」
+MAP@「@」＝「@」
+MAP@「!」＝「!」
+MAP@「?」＝「?」
+MAP@「-」＝「-」
+MAP@「#」＝「#」
+MAP@「\」＝「＼」
+MAP@「+」＝「+」
+MAP@「;」＝「;」
+MAP@「:」＝「:」
+MAP@「_」＝「_」
+MAP@「%」＝「%」
+MAP@「$」＝「$」
+MAP@「&」＝「&」
+MAP@「'」＝「'」
+
+# ローマ字からひらがなへの変換
+# チャンク: 変換対象のローマ字
+# 戻り値: 対応するひらがな、対応がない場合は空
+●(チャンクを)RomajiMap_find
+　　もし、チャンク==空ならば
+　　　　空を戻す。
+　　ここまで。
+　　キー=チャンクを小文字変換。
+　　結果=MAP@キー。
+　　結果を戻す。
+ここまで。
